@@ -2,6 +2,8 @@
 
 [![RevisedBy](https://img.shields.io/badge/Written%20by-Deartoday-0077B0)](https://github.com/TeamDearToday)
 
+### Dear today는 [타입스크립트 공식 문서](https://radlohead.gitbook.io/typescript-deep-dive/styleguide#변수-함수) 코드 컨벤션을 따릅니다.
+
 ### 변수-함수
 변수와 함수 이름에 camelCase 형식을 사용합니다.  
 
